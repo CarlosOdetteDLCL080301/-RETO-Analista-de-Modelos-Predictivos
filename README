@@ -1,0 +1,3 @@
+# Comando para el entorno virtual
+python -m venv DataAnalyst
+ .\DataAnalyst\Scripts\activate
